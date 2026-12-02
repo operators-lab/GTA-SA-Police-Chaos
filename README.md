@@ -30,11 +30,12 @@ A CLEO script for Grand Theft Auto: San Andreas that changes wanted-level behavi
 
 ## Installation
 
-1. Install a compatible CLEO setup for GTA San Andreas.
+1. Install a compatible CLEO 4.4.4(tested) setup for GTA San Andreas.
 2. Download `Police_Chaos.cs` from the [latest GitHub Release](../../releases/latest).
 3. Place the downloaded `.cs` file in the game's CLEO scripts folder.
 4. Launch the game. The system is disabled by default.
-5. Press **Left Ctrl + 6** to enable or disable it.
+5. Press **Left Ctrl + 6** to enable.
+6. To disable it, restart or reload the game.
 
 ## Releases
 
@@ -44,7 +45,7 @@ Download the compiled script from the [Releases page](../../releases). The repos
 
 This project targets the CLEO scripting environment for GTA San Andreas and is authored for Sanny Builder 4.
 
-The v8 script has not been independently compiled or tested in every game/CLEO configuration. Behavior may vary by game version, CLEO version, and other installed scripts. Back up your game files before installing.
+The v1.0 script has not been independently compiled or tested in every game/CLEO configuration. Behavior may vary by game version, CLEO version, and other installed scripts. Back up your game files before installing.
 
 Known limitations:
 - Tank behavior is a drive-to-position behavior, not a confirmed combat AI routine.

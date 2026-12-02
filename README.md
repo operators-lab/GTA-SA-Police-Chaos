@@ -8,6 +8,7 @@ A CLEO script for Grand Theft Auto: San Andreas that changes wanted-level behavi
 - Toggle the system with **Left Ctrl + 6**.
 - The system starts disabled when the game is loaded.
 - Wanted levels are randomized, including occasional 0-star periods.
+- To disable it, restart or reload the game.
 
 ### Ambient patrols and responses
 - Randomized black police vehicles, including ordinary cars, vans, pickups, wagons, 4x4s and muscle cars.
